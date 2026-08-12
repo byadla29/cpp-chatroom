@@ -1,0 +1,33 @@
+[36m
+	====== Chat room listening on port 9200 ======
+[0m	Press Ctrl+C to shut down.
+
+[32muser3 has joined[0m
+[34muser7 has joined[0m
+[35muser1 has joined[0m
+[33muser6 has joined[0m
+[36muser8 has joined[0m
+[31muser2 has joined[0m
+[32muser5 has joined[0m
+[33muser4 has joined[0m
+[34muser9 has joined[0m
+[31muser2: [0mmessage from user2
+[32muser5: [0mmessage from user5
+[32muser3: [0mmessage from user3
+[35muser1: [0mmessage from user1
+[33muser6: [0mmessage from user6
+[36muser8: [0mmessage from user8
+[34muser7: [0mmessage from user7
+[33muser4: [0mmessage from user4
+[34muser9: [0mmessage from user9
+[35muser1 has left[0m
+[33muser4 has left[0m
+[32muser5 has left[0m
+[36muser8 has left[0m
+[34muser7 has left[0m
+[33muser6 has left[0m
+[32muser3 has left[0m
+[34muser9 has left[0m
+[31muser2 has left[0m
+
+Shutting down...

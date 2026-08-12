@@ -1,0 +1,15 @@
+[36m
+	====== Chat room listening on port 9100 ======
+[0m	Press Ctrl+C to shut down.
+
+[33malice has joined[0m
+[32mbob has joined[0m
+[34mcarol has joined[0m
+[33malice: [0mhello everyone
+[32mbob: [0mhey alice
+[34mcarol: [0mcarol here
+[33malice has left[0m
+[32mbob has left[0m
+[34mcarol has left[0m
+
+Shutting down...
